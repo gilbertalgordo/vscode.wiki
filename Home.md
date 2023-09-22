@@ -12,3 +12,7 @@ https://gist.github.com/gilbertalgordo
 
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/vscode/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/vscode/actions/workflows/defender-for-devops.yml)
 
+[![PSScriptAnalyzer](https://github.com/gilbertalgordo/vscode/actions/workflows/powershell.yml/badge.svg)](https://github.com/gilbertalgordo/vscode/actions/workflows/powershell.yml)
+
+
+

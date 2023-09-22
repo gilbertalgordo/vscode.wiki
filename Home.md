@@ -5,3 +5,5 @@ https://gist.github.com/gilbertalgordo
 [![CodeQL](https://github.com/gilbertalgordo/vscode/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/vscode/actions/workflows/codeql.yml)
 
 [![pages-build-deployment](https://github.com/gilbertalgordo/vscode/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/vscode/actions/workflows/pages/pages-build-deployment)
+
+[![OSSAR](https://github.com/gilbertalgordo/vscode/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/vscode/actions/workflows/ossar.yml)

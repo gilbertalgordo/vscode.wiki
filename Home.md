@@ -10,3 +10,5 @@ https://gist.github.com/gilbertalgordo
 
 [![CodeQL](https://github.com/gilbertalgordo/vscode/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/vscode/actions/workflows/github-code-scanning/codeql)
 
+[![Microsoft Defender For Devops](https://github.com/gilbertalgordo/vscode/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/vscode/actions/workflows/defender-for-devops.yml)
+
